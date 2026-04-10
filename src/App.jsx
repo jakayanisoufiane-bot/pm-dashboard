@@ -184,7 +184,7 @@ function Projects({ projects, onUpdate }) {
       {projects.map(p => (
         <div key={p.id} className="proj-item">
           <span className="dot" style={{ background: p.color }} /><span>{p.name}</span>
-<button onClick={() => onUpdate(projects.filter(x => x.id !== p.id))}>×</button>
+          <button onClick={() => onUpdate(projects.filter(x => x.id !== p.id))}>×</button>
         </div>
       ))}
       <div className="row">
